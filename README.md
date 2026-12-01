@@ -194,6 +194,6 @@ ia  = x'·a + x·y'·a·b + x·y'·z·a + x·z·a'·b + x·y·z·a' + x·y·a'·
 
 <div align="center">
 
-Feito por **[Douglas Amon](https://github.com/Douglas-Amon)** · UFRN
+Feito por **[Douglas Amon](https://github.com/Douglas-Amon)** , **[Anajulia Soares](https://github.com/anajuliafreitas132)**· UFRN
 
 </div>
