@@ -9,7 +9,7 @@ end entity;
 
 architecture behav of registrador_6bits is
 begin
-    process (clk)
+    process (clk, ld)
     begin
         if (clk'event AND clk = '1' AND ld = '1') then
                 q <= d;
